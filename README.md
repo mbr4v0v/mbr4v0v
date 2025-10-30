@@ -1,8 +1,8 @@
 # Hi, I'm Marco 👋
-My skills are 50% Commercial and a strong %50 Technical
-I am a passionate for Cloud
-Linux advocate
-Engineer
+My skills are Commercial and a strong Technical
+I am a passionate for Cloud, and Kubernetes
+Linux advocate and Windows Admin
+Engineer and Openstack fan
 
 
 ![mbr4v0v's Stats](https://github-readme-stats.vercel.app/api?username=mbr4v0v&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
