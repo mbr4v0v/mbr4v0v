@@ -8,24 +8,24 @@ Ingeniero en Santiago de Chile, mitad técnico y mitad comercial. Trabajo con nu
 
 <a href="https://github.com/mbr4v0v/service2pets"><img src="https://raw.githubusercontent.com/mbr4v0v/service2pets/main/docs/manuales/imagenes/portada.jpg" width="260" align="right" alt="Service2Pets: un perro feliz junto a un celular con el mapa de la app"></a>
 
-**[Service2Pets](https://github.com/mbr4v0v/service2pets)**
-Web para celular que muestra en un mapa a los paseadores y cuidadores de perros cercanos, y permite pedir un servicio. Es una versión de prueba, se instala con un comando y trae manuales.
+**[Service2Pets](https://github.com/mbr4v0v/service2pets)**<br>
+Web para celular que muestra en un mapa a los paseadores y cuidadores de perros cercanos, y permite pedir un servicio. Es una versión de prueba, se instala con un comando y trae manuales.<br>
 `React` `TypeScript` `Fastify` `PostgreSQL` `Docker`
 
-**[Kubernetes desde cero](https://github.com/mbr4v0v/kubernetes-desde-cero-operado-con-claude)**
-Manual para montar un clúster de laboratorio de cuatro nodos, con monitoreo, alertas y respaldos. Pensado para quienes empiezan.
+**[Kubernetes desde cero](https://github.com/mbr4v0v/kubernetes-desde-cero-operado-con-claude)**<br>
+Manual para montar un clúster de laboratorio de cuatro nodos, con monitoreo, alertas y respaldos. Pensado para quienes empiezan.<br>
 `Kubernetes` `Cilium` `Prometheus`
 
-**[Pruebas de estrés en Kubernetes](https://github.com/mbr4v0v/Pruebas-de-stress-sobre-Kubernetes)**
-Qué pasa al llenar un clúster, llevar la CPU al máximo y agotar la memoria. Un nodo se congeló, y ahí está explicado por qué.
+**[Pruebas de estrés en Kubernetes](https://github.com/mbr4v0v/Pruebas-de-stress-sobre-Kubernetes)**<br>
+Qué pasa al llenar un clúster, llevar la CPU al máximo y agotar la memoria. Un nodo se congeló, y ahí está explicado por qué.<br>
 `Kubernetes` `Python`
 
-**[Claude controlando Cisco Packet Tracer](https://github.com/mbr4v0v/Claude-MCP-Cisco-PacketTracer)**
-Redes OSPF armadas pidiéndolas en lenguaje natural, con cortes de enlace provocados para probar el respaldo.
+**[Claude controlando Cisco Packet Tracer](https://github.com/mbr4v0v/Claude-MCP-Cisco-PacketTracer)**<br>
+Redes OSPF armadas pidiéndolas en lenguaje natural, con cortes de enlace provocados para probar el respaldo.<br>
 `Cisco` `OSPF` `MCP`
 
-**[Análisis de una (no tan) Smart TV](https://github.com/mbr4v0v/An-lisis-de-red-y-firmware-de-No-Tan-Smart-TV)**
-Informe sobre la red y el firmware de un televisor Samsung.
+**[Análisis de una (no tan) Smart TV](https://github.com/mbr4v0v/An-lisis-de-red-y-firmware-de-No-Tan-Smart-TV)**<br>
+Informe sobre la red y el firmware de un televisor Samsung.<br>
 `Redes` `Firmware`
 
 ## Con qué trabajo
