@@ -36,7 +36,7 @@ Informe sobre la red y el firmware de un televisor Samsung.<br>
 | **Contenedores** | Docker, Kubernetes, Terraform |
 | **Sistemas** | Linux, Windows |
 | **IA** | Claude Code, MCP, Ollama |
-| **Idiomas** | Español, inglés, algo de japonés y chino inicial |
+| **Idiomas** | Español, inglés, portugués, algo de japonés y chino inicial |
 
 ## Escribo y aprendo
 
