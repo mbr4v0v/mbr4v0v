@@ -1,68 +1,51 @@
-# Hi, I'm Marco 👋
-My skills are 50% Commercial and a 50% Technical
-I am a passionate for Cloud, and Kubernetes
-Linux advocate and Windows Admin
-Engineer and Openstack fan since Essex
+# Hola, soy Marco Bravo 👋
 
+Ingeniero en Santiago de Chile, mitad técnico y mitad comercial. Trabajo con nube, Kubernetes y Linux, y hoy construyo y documento proyectos con ayuda de inteligencia artificial.
 
-![mbr4v0v's Stats](https://github-readme-stats.vercel.app/api?username=mbr4v0v&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
+**AWS Certified Solutions Architect – Associate** · Bootcamp SCL: [bootcamp.cl](https://www.bootcamp.cl)
 
+## Proyectos
 
-## 🚀 About Me
+<a href="https://github.com/mbr4v0v/service2pets"><img src="https://raw.githubusercontent.com/mbr4v0v/service2pets/main/docs/manuales/imagenes/portada.jpg" width="260" align="right" alt="Service2Pets: un perro feliz junto a un celular con el mapa de la app"></a>
 
-- 🔭 I'm currently pursuing my certification on some clouds, for now I'm Certified AWS Certified Solutions Architect – Associate.
-- 📝 I write things out technology in Linkedin.com mainly about Kubernetes.
-- 🌐 Proud member of SETI for many yrs.
-- ✍️ Content Writer at https://linuxstgo.wordpress.com IMS based on Open Source
+**[Service2Pets](https://github.com/mbr4v0v/service2pets)**
+Web para celular que muestra en un mapa a los paseadores y cuidadores de perros cercanos, y permite pedir un servicio. Es una versión de prueba, se instala con un comando y trae manuales.
+`React` `TypeScript` `Fastify` `PostgreSQL` `Docker`
 
-## My Articles 
-- Article here https://www.linkedin.com/pulse/instalando-kubernetes-en-ubuntu-22045-lts-y-con-vez-de-marco-bravo-v--lvogf/?trackingId=VneGMj%2F%2FQBKVmXnGrtY8TA%3D%3D
-- and in at https://linuxstgo.wordpress.com
+**[Kubernetes desde cero](https://github.com/mbr4v0v/kubernetes-desde-cero-operado-con-claude)**
+Manual para montar un clúster de laboratorio de cuatro nodos, con monitoreo, alertas y respaldos. Pensado para quienes empiezan.
+`Kubernetes` `Cilium` `Prometheus`
 
+**[Pruebas de estrés en Kubernetes](https://github.com/mbr4v0v/Pruebas-de-stress-sobre-Kubernetes)**
+Qué pasa al llenar un clúster, llevar la CPU al máximo y agotar la memoria. Un nodo se congeló, y ahí está explicado por qué.
+`Kubernetes` `Python`
 
-## Tech Stack
-My Skills  Linux, Docker K8's, AWS, GCP , AI GCP.
-English and Spanish 
-Chinese begginer
-Japanes something more that begginer
+**[Claude controlando Cisco Packet Tracer](https://github.com/mbr4v0v/Claude-MCP-Cisco-PacketTracer)**
+Redes OSPF armadas pidiéndolas en lenguaje natural, con cortes de enlace provocados para probar el respaldo.
+`Cisco` `OSPF` `MCP`
 
-## 🌱 Currently Exploring
+**[Análisis de una (no tan) Smart TV](https://github.com/mbr4v0v/An-lisis-de-red-y-firmware-de-No-Tan-Smart-TV)**
+Informe sobre la red y el firmware de un televisor Samsung.
+`Redes` `Firmware`
 
-- 🚀 Learning Public and Hibrid Clouds
-  - AWS, AZURE, GCP,
-  - AI on Clouds and on-premises  
-  - Kubernetes
-  - Containers
-  - A Lot or Linux
-  - Gitub
-  - Diving into SQL 
+## Con qué trabajo
 
- ## 🏆 Achievements 
+| | |
+|---|---|
+| **Nube** | AWS, Google Cloud, OpenStack |
+| **Contenedores** | Docker, Kubernetes, Terraform |
+| **Sistemas** | Linux, Windows |
+| **IA** | Claude Code, MCP, Ollama |
+| **Idiomas** | Español, inglés, algo de japonés y chino inicial |
 
-- 🌟 Completed 
-   AWS Certified Solutions Architect - Associate.
-   Preparing Networking and Security Specialty.
+## Escribo y aprendo
 
-## 📬 Get in Touch
+- [Instalando Kubernetes en Ubuntu 22.04.5 LTS](https://www.linkedin.com/pulse/instalando-kubernetes-en-ubuntu-22045-lts-y-con-vez-de-marco-bravo-v--lvogf/), en LinkedIn
+- [Open IMSCore en Fedora Linux](https://linuxstgo.wordpress.com), mi blog de 2020 hacia atrás
+- Ahora preparo las especialidades de redes y de seguridad de AWS
 
-- Connect with me on LinkedIn.com https://www.linkedin.com/in/mbravov/
-- Read more of my articles on Medium and https://linuxstgo.wordpress.com IMS based on Open Source
+## Hablemos
 
-Thanks for stopping by! Let's connect and explore the fascinating world of technology together. 🚀
+[LinkedIn](https://www.linkedin.com/in/mbravov/) · [bootcamp.cl](https://www.bootcamp.cl) · [X](https://x.com/BootcampSCL)
 
-Gracias por leerme.
-
-M4rc0
-<!--
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>**In English:** engineer in Santiago, Chile. Cloud, Kubernetes, Linux and AI-assisted projects. Half technical, half commercial. Happy to talk in English or Spanish.</sub>
