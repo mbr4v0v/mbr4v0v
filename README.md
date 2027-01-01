@@ -45,6 +45,6 @@ Informe sobre la red y el firmware de un televisor Samsung.<br>
 
 ## Hablemos
 
-[bootcamp.cl](https://www.bootcamp.cl)
+[bootcamp.cl](https://www.bootcamp.cl) · [X de Bootcamp SCL](https://x.com/BootcampSCL)
 
 <sub>**In English:** engineer in Santiago, Chile. Cloud, Kubernetes, Linux and AI-assisted projects. Half technical, half commercial. Happy to talk in English or Spanish.</sub>
