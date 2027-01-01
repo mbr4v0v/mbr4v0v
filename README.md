@@ -40,12 +40,11 @@ Informe sobre la red y el firmware de un televisor Samsung.<br>
 
 ## Escribo y aprendo
 
-- [Instalando Kubernetes en Ubuntu 22.04.5 LTS](https://www.linkedin.com/pulse/instalando-kubernetes-en-ubuntu-22045-lts-y-con-vez-de-marco-bravo-v--lvogf/), en LinkedIn
 - [Open IMSCore en Fedora Linux](https://linuxstgo.wordpress.com), mi blog de 2020 hacia atrás
 - Ahora preparo las especialidades de redes y de seguridad de AWS
 
 ## Hablemos
 
-[LinkedIn](https://www.linkedin.com/in/mbravov/) · [bootcamp.cl](https://www.bootcamp.cl) · [X](https://x.com/BootcampSCL)
+[bootcamp.cl](https://www.bootcamp.cl)
 
 <sub>**In English:** engineer in Santiago, Chile. Cloud, Kubernetes, Linux and AI-assisted projects. Half technical, half commercial. Happy to talk in English or Spanish.</sub>
